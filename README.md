@@ -52,15 +52,6 @@ All through a **clean, interactive command-line interface**.
 
 ---
 
-# 🖥️ Demo
-
-*(Add a GIF here once available)*
-
-Example:
-
-```
-assets/reconx-demo.gif
-```
 
 Example CLI output:
 
