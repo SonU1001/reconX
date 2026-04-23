@@ -33,6 +33,9 @@ It performs multiple reconnaissance tasks in **one automated run**, including:
 * WHOIS lookup
 * Port scanning
 
+<img width="1920" height="936" alt="image" src="https://github.com/user-attachments/assets/03e8697d-b3e6-4efd-bf3e-4a5f0796f8da" />
+
+
 All through a **clean, interactive command-line interface**.
 
 ---
